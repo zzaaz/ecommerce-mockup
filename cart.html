@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - SHOP.CO</title>
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <div class="promo-bar">
+        <div class="container promo-content">
+            <p>Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a></p>
+            <button class="promo-close">×</button>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="logo" href="index.html">SHOP.CO</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Shop <img src="assets/icons/down_arrow.png" alt="Dropdown arrow" class="dropdown-arrow"></a></li>
+                    <li><a href="product-detail.html">On Sale</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Brands</a></li>
+                </ul>
+            </nav>
+            <form class="search">
+                <input type="search" placeholder="Search for products…" />
+            </form>
+            <div class="header-actions">
+            <a href="#" class="action">
+                <img src="assets/icons/search.png" alt="search" class="icon">
+            </a>
+              <a href="cart.html" class="action">
+                <img src="assets/icons/cart.png" alt="Cart" class="icon">
+              </a>
+              <a href="#" class="action">
+                <img src="assets/icons/user.png" alt="Account" class="icon">
+              </a>
+            </div> 
+        </div>
+    </header>
+
+    <main>
+        <nav class="breadcrumb">
+            <div class="container">
+                <a href="index.html">Home</a>
+                <img src="assets/icons/right_arrow.png">
+                <span class="current">Cart</span>
+            </div>
+        </nav>
+
+        <div class="container cart-layout">
+            <h1 class="cart-title">YOUR CART</h1>
+            
+            <div class="cart-content">
+                <div class="cart-items">
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="assets/product_detail_page/Gradient Graphic Tshirt.png" alt="Gradient Graphic T-shirt">
+                        </div>
+                        <div class="item-details">
+                            <h3>Gradient Graphic T-shirt</h3>
+                            <div class="item-attributes">
+                                <span>Size: Large</span>
+                                <span>Color: White</span>
+                            </div>
+                            <div class="item-price">$145</div>
+                        </div>
+                        <div class="item-controls">
+                            <button class="delete-btn">
+                                <img src="assets/icons/delete.png" alt="Delete" class="delete-icon">
+                            </button>
+                            <div class="quantity-selector">
+                                <button class="qty-btn">-</button>
+                                <input type="number" value="1">
+                                <button class="qty-btn">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="assets/Checkered shirt.svg" alt="Checkered Shirt">
+                        </div>
+                        <div class="item-details">
+                            <h3>Checkered Shirt</h3>
+                            <div class="item-attributes">
+                                <span>Size: Medium</span>
+                                <span>Color: Red</span>
+                            </div>
+                            <div class="item-price">$180</div>
+                        </div>
+                        <div class="item-controls">
+                            <button class="delete-btn">
+                                <img src="assets/icons/delete.png" alt="Delete" class="delete-icon">
+                            </button>
+                            <div class="quantity-selector">
+                                <button class="qty-btn">-</button>
+                                <input type="number" value="1">
+                                <button class="qty-btn">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="assets/Skinny Fit Jeans.svg" alt="Skinny Fit Jeans">
+                        </div>
+                        <div class="item-details">
+                            <h3>Skinny Fit Jeans</h3>
+                            <div class="item-attributes">
+                                <span>Size: Large</span>
+                                <span>Color: Blue</span>
+                            </div>
+                            <div class="item-price">$240</div>
+                        </div>
+                        <div class="item-controls">
+                            <button class="delete-btn">
+                                <img src="assets/icons/delete.png" alt="Delete" class="delete-icon">
+                            </button>
+                            <div class="quantity-selector">
+                                <button class="qty-btn">-</button>
+                                <input type="number" value="1">
+                                <button class="qty-btn">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-summary">
+                    <h2>Order Summary</h2>
+                    
+                    <div class="summary-details">
+                        <div class="summary-line">
+                            <span>Subtotal</span>
+                            <span>$565</span>
+                        </div>
+                        <div class="summary-line">
+                            <span>Discount (-20%)</span>
+                            <span class="discount">-$113</span>
+                        </div>
+                        <div class="summary-line">
+                            <span>Delivery Fee</span>
+                            <span>$15</span>
+                        </div>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span>$467</span>
+                    </div>
+
+                    <div class="promo-section">
+                        <div class="promo-input">
+                            <input type="text" placeholder="Add promo code">
+                            <button class="apply-btn">Apply</button>
+                        </div>
+                    </div>
+
+                    <button class="checkout-btn">
+                        Go to Checkout
+                        <span class="arrow">→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <section class="newsletter">
+            <div class="container newsletter-bar">
+                <h3>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" />
+                    <button class="btn btn-secondary">Subscribe to Newsletter</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="about">
+                <a class="logo" href="index.html">SHOP.CO</a>
+                <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                <div class="social-links">
+                    <img src="assets/social/twitter.svg" alt="twitter" class="facebook">
+                    <img src="assets/social/facebook.svg" alt="facebook" class="facebook">
+                    <img src="assets/social/instagram.svg" alt="instagram" class="instagram">
+                    <img src="assets/social/githab.svg" alt="githab" class="githab">
+                </div>
+            </div>
+            <nav class="footer-col">
+                <h4>COMPANY</h4>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Works</a></li>
+                    <li><a href="#">Career</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col">
+                <h4>HELP</h4>
+                <ul>
+                    <li><a href="#">Customer Support</a></li>
+                    <li><a href="#">Delivery Details</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col">
+                <h4>FAQ</h4>
+                <ul>
+                    <li><a href="#">Account</a></li>
+                    <li><a href="#">Manage Deliveries</a></li>
+                    <li><a href="#">Orders</a></li>
+                    <li><a href="#">Payments</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col">
+                <h4>RESOURCES</h4>
+                <ul>
+                    <li><a href="#">Free eBooks</a></li>
+                    <li><a href="#">Development Tutorial</a></li>
+                    <li><a href="#">How-to Blog</a></li>
+                    <li><a href="#">YouTube Playlist</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="container footer-bottom">
+          <p>Shop.co © 2000–2023, All Rights Reserved</p>
+          <div class="payments">
+            <img src="assets/payment_methods/visa.png" alt="Visa" class="payment-badge">
+            <img src="assets/payment_methods/mastercard.png" alt="MasterCard" class="payment-badge">
+            <img src="assets/payment_methods/paypal.png" alt="PayPal" class="payment-badge">
+            <img src="assets/payment_methods/applepay.png" alt="Apple Pay" class="payment-badge">
+            <img src="assets/payment_methods/googlepay.png" alt="Google Pay" class="payment-badge">
+          </div>
+    </footer>
+</body>
+</html>
